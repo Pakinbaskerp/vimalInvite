@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import Image from "next/image";
 import { AnimatePresence, motion, useInView } from "framer-motion";
 import { calData, buildGoogleCalUrl, downloadICS, DAYS_IN_MONTH, LEADING_EMPTY_DAYS, DOWS } from "@/lib/weddingData";
 import { useWedding } from "@/lib/WeddingContext";
@@ -84,6 +85,17 @@ export default function SaveTheDate() {
 
   return (
     <section className="section savedate-section" id="savedate">
+      <div className="section-bg-art" aria-hidden="true">
+        <Image
+          src="/images/hero-couple.png"
+          alt=""
+          fill
+          sizes="100vw"
+          quality={55}
+          style={{ objectFit: "contain", objectPosition: "center 30%" }}
+        />
+      </div>
+      <div className="section-bg-scrim" aria-hidden="true" />
       <div className="section-inner">
         <motion.h2
           className="section-heading"

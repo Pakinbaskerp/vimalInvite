@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import confetti from "canvas-confetti";
+import Image from "next/image";
 import { useWedding } from "@/lib/WeddingContext";
 
 const WISHES_KEY = "vimal_ancy_christian_wishes";
@@ -64,6 +65,17 @@ export default function BlessingsSection() {
 
   return (
     <section className="section wishes-section" id="blessings">
+      <div className="section-bg-art" aria-hidden="true">
+        <Image
+          src="/images/theme-courtyard-floral.png"
+          alt=""
+          fill
+          sizes="100vw"
+          quality={55}
+          style={{ objectFit: "cover", objectPosition: "center 25%" }}
+        />
+      </div>
+      <div className="section-bg-scrim" aria-hidden="true" />
       <div className="section-inner">
         <motion.div
           className="section-kicker"

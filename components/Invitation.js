@@ -14,6 +14,7 @@ import BlessingsSection from "./BlessingsSection";
 import Footer from "./Footer";
 import FloatingPetals from "./FloatingPetals";
 import GoldDust from "./GoldDust";
+import ShootingStars from "./ShootingStars";
 import NavDrawer from "./NavDrawer";
 import AudioManager from "./AudioManager";
 import Toast from "./Toast";
@@ -34,6 +35,7 @@ function InvitationInner() {
       <AudioManager />
       <FloatingPetals />
       <GoldDust />
+      <ShootingStars />
       <CurtainGate />
 
       <main>
