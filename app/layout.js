@@ -80,6 +80,9 @@ export const metadata = {
   title: "Vimal & Ancy | Christian Wedding Invitation",
   description:
     "With God's grace and blessings, Vimal & Ancy invite you to celebrate their holy matrimony on 18 & 20 January 2027.",
+};
+
+export const viewport = {
   themeColor: "#d8c3dc",
 };
 
