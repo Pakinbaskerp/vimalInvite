@@ -172,9 +172,7 @@ export default function CurtainGate() {
       <div className="gate-top">
         <div className="gate-blessing">With God&apos;s Grace &amp; Blessings</div>
         <div className="gate-names">
-          <span className="script-name foil-wine">
-            Vima<span className="vimal-l">l</span>
-          </span>
+          <span className="script-name foil-wine">Vimal</span>
           <span className="amp">&amp;</span>
           <span className="script-name foil-orchid">Ancy</span>
         </div>

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { useWedding } from "@/lib/WeddingContext";
 
@@ -11,20 +12,16 @@ const item = {
   hidden: { opacity: 0, y: 22 },
   shown: { opacity: 1, y: 0, transition: { duration: 0.9, ease: [0.22, 1, 0.36, 1] } },
 };
+const frameItem = {
+  hidden: { opacity: 0, scale: 0.9, y: 18 },
+  shown: { opacity: 1, scale: 1, y: 0, transition: { duration: 0.9, ease: [0.22, 1, 0.36, 1] } },
+};
 
 export default function Hero() {
   const { gateOpen } = useWedding();
 
   return (
     <section className={`hero${gateOpen ? " revealed" : ""}`} id="home" aria-label="Wedding Celebration Hero">
-      <motion.div
-        className="hero-bg"
-        aria-hidden="true"
-        initial={{ scale: 1.06 }}
-        animate={{ scale: gateOpen ? 1 : 1.06 }}
-        transition={{ duration: 2.4, ease: [0.16, 1, 0.3, 1] }}
-      />
-      <div className="hero-scrim" aria-hidden="true" />
       <div className="hero-floral-fg left" aria-hidden="true" />
       <div className="hero-floral-fg right" aria-hidden="true" />
 
@@ -44,12 +41,26 @@ export default function Hero() {
           &ldquo;This is from the Lord.&rdquo; <span>GENESIS 24:50</span>
         </motion.div>
         <motion.h1 variants={item} className="hero-names">
-          <span className="first foil-wine">
-            Vima<span className="vimal-l">l</span>
-          </span>
+          <span className="first foil-wine">Vimal</span>
           <span className="mid">&amp;</span>
           <span className="second foil-orchid">Ancy</span>
         </motion.h1>
+
+        <motion.div
+          className="hero-portrait-frame"
+          variants={frameItem}
+          whileHover={{ scale: 1.02, rotate: -0.4 }}
+        >
+          <Image
+            src="/images/hero-couple.png"
+            alt="Vimal and Ancy's Happy Wedding portrait"
+            fill
+            sizes="(max-width: 600px) 70vw, 400px"
+            style={{ objectFit: "cover" }}
+            priority
+          />
+        </motion.div>
+
         <motion.div variants={item} className="hero-date">
           18 &amp; 20 JANUARY 2027
         </motion.div>
