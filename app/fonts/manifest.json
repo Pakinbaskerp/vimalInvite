@@ -1,0 +1,186 @@
+[
+  {
+    "slug": "cormorant-garamond",
+    "family": "Cormorant Garamond",
+    "weight": "400",
+    "style": "normal",
+    "file": "cormorant-garamond/400-normal.woff2",
+    "bytes": 13920
+  },
+  {
+    "slug": "cormorant-garamond",
+    "family": "Cormorant Garamond",
+    "weight": "500",
+    "style": "normal",
+    "file": "cormorant-garamond/500-normal.woff2",
+    "bytes": 14096
+  },
+  {
+    "slug": "cormorant-garamond",
+    "family": "Cormorant Garamond",
+    "weight": "600",
+    "style": "normal",
+    "file": "cormorant-garamond/600-normal.woff2",
+    "bytes": 14184
+  },
+  {
+    "slug": "cormorant-garamond",
+    "family": "Cormorant Garamond",
+    "weight": "700",
+    "style": "normal",
+    "file": "cormorant-garamond/700-normal.woff2",
+    "bytes": 13832
+  },
+  {
+    "slug": "cormorant-garamond",
+    "family": "Cormorant Garamond",
+    "weight": "400",
+    "style": "italic",
+    "file": "cormorant-garamond/400-italic.woff2",
+    "bytes": 14748
+  },
+  {
+    "slug": "cormorant-garamond",
+    "family": "Cormorant Garamond",
+    "weight": "500",
+    "style": "italic",
+    "file": "cormorant-garamond/500-italic.woff2",
+    "bytes": 14828
+  },
+  {
+    "slug": "cormorant-garamond",
+    "family": "Cormorant Garamond",
+    "weight": "600",
+    "style": "italic",
+    "file": "cormorant-garamond/600-italic.woff2",
+    "bytes": 14940
+  },
+  {
+    "slug": "cormorant-garamond",
+    "family": "Cormorant Garamond",
+    "weight": "700",
+    "style": "italic",
+    "file": "cormorant-garamond/700-italic.woff2",
+    "bytes": 14372
+  },
+  {
+    "slug": "playfair-display",
+    "family": "Playfair Display",
+    "weight": "500",
+    "style": "normal",
+    "file": "playfair-display/500-normal.woff2",
+    "bytes": 12248
+  },
+  {
+    "slug": "playfair-display",
+    "family": "Playfair Display",
+    "weight": "600",
+    "style": "normal",
+    "file": "playfair-display/600-normal.woff2",
+    "bytes": 12224
+  },
+  {
+    "slug": "playfair-display",
+    "family": "Playfair Display",
+    "weight": "700",
+    "style": "normal",
+    "file": "playfair-display/700-normal.woff2",
+    "bytes": 12360
+  },
+  {
+    "slug": "playfair-display",
+    "family": "Playfair Display",
+    "weight": "500",
+    "style": "italic",
+    "file": "playfair-display/500-italic.woff2",
+    "bytes": 13308
+  },
+  {
+    "slug": "playfair-display",
+    "family": "Playfair Display",
+    "weight": "600",
+    "style": "italic",
+    "file": "playfair-display/600-italic.woff2",
+    "bytes": 13572
+  },
+  {
+    "slug": "playfair-display",
+    "family": "Playfair Display",
+    "weight": "700",
+    "style": "italic",
+    "file": "playfair-display/700-italic.woff2",
+    "bytes": 13520
+  },
+  {
+    "slug": "great-vibes",
+    "family": "Great Vibes",
+    "weight": "400",
+    "style": "normal",
+    "file": "great-vibes/400-normal.woff2",
+    "bytes": 4548
+  },
+  {
+    "slug": "sacramento",
+    "family": "Sacramento",
+    "weight": "400",
+    "style": "normal",
+    "file": "sacramento/400-normal.woff2",
+    "bytes": 14352
+  },
+  {
+    "slug": "cinzel-decorative",
+    "family": "Cinzel Decorative",
+    "weight": "400",
+    "style": "normal",
+    "file": "cinzel-decorative/400-normal.woff2",
+    "bytes": 8024
+  },
+  {
+    "slug": "cinzel-decorative",
+    "family": "Cinzel Decorative",
+    "weight": "700",
+    "style": "normal",
+    "file": "cinzel-decorative/700-normal.woff2",
+    "bytes": 8600
+  },
+  {
+    "slug": "cinzel",
+    "family": "Cinzel",
+    "weight": "600",
+    "style": "normal",
+    "file": "cinzel/600-normal.woff2",
+    "bytes": 8352
+  },
+  {
+    "slug": "cinzel",
+    "family": "Cinzel",
+    "weight": "700",
+    "style": "normal",
+    "file": "cinzel/700-normal.woff2",
+    "bytes": 8256
+  },
+  {
+    "slug": "plus-jakarta-sans",
+    "family": "Plus Jakarta Sans",
+    "weight": "500",
+    "style": "normal",
+    "file": "plus-jakarta-sans/500-normal.woff2",
+    "bytes": 1072
+  },
+  {
+    "slug": "plus-jakarta-sans",
+    "family": "Plus Jakarta Sans",
+    "weight": "600",
+    "style": "normal",
+    "file": "plus-jakarta-sans/600-normal.woff2",
+    "bytes": 1052
+  },
+  {
+    "slug": "plus-jakarta-sans",
+    "family": "Plus Jakarta Sans",
+    "weight": "700",
+    "style": "normal",
+    "file": "plus-jakarta-sans/700-normal.woff2",
+    "bytes": 1016
+  }
+]

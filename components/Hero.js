@@ -57,19 +57,6 @@ export default function Hero() {
           A Holy Union, Blessed by God
         </motion.div>
       </motion.div>
-
-      <motion.a
-        href="#invitation"
-        className="scroll-cue"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: gateOpen ? 1 : 0 }}
-        transition={{ delay: 1.1, duration: 0.6 }}
-      >
-        <span>Scroll</span>
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-          <path d="M6 9l6 6 6-6" />
-        </svg>
-      </motion.a>
     </section>
   );
 }

@@ -5,10 +5,10 @@ import { useWedding } from "@/lib/WeddingContext";
 
 export default function GoldDust() {
   const canvasRef = useRef(null);
-  const { reducedMotion } = useWedding();
+  const { reducedMotion, gateOpen } = useWedding();
 
   useEffect(() => {
-    if (reducedMotion) return undefined;
+    if (reducedMotion || !gateOpen) return undefined;
     const canvas = canvasRef.current;
     if (!canvas) return undefined;
     const ctx = canvas.getContext("2d");
@@ -27,7 +27,7 @@ export default function GoldDust() {
     resize();
     window.addEventListener("resize", resize);
 
-    const motes = Array.from({ length: 38 }, () => ({
+    const motes = Array.from({ length: 22 }, () => ({
       x: Math.random() * dW,
       y: Math.random() * dH,
       r: 0.9 + Math.random() * 2.2,
@@ -38,6 +38,10 @@ export default function GoldDust() {
     }));
 
     function draw() {
+      if (document.hidden) {
+        raf = requestAnimationFrame(draw);
+        return;
+      }
       ctx.clearRect(0, 0, dW, dH);
       for (const m of motes) {
         m.x += m.vx;
@@ -63,7 +67,7 @@ export default function GoldDust() {
       cancelAnimationFrame(raf);
       window.removeEventListener("resize", resize);
     };
-  }, [reducedMotion]);
+  }, [reducedMotion, gateOpen]);
 
   return <canvas id="goldDust" ref={canvasRef} aria-hidden="true" />;
 }
