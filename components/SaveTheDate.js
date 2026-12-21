@@ -112,7 +112,7 @@ export default function SaveTheDate() {
           <div className="arch-floral-band" aria-hidden="true" />
           <div className="arch-card">
             <div className="arch-card-photo" aria-hidden="true" />
-            <div className="arch-seal-pill">V &amp; A</div>
+            <div className="arch-seal-pill">V<span className="mono-amp">&amp;</span>A</div>
             <div className="arch-card-content">
 
             <div className="cal-tabs" role="tablist" aria-label="Select celebration date">

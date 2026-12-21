@@ -16,7 +16,7 @@ export default function LoadingScreen({ progress }) {
         transition={{ duration: 0.6, ease: "easeOut" }}
       >
         <span className="loading-ring" aria-hidden="true" />
-        V&amp;A
+        V<span className="mono-amp">&amp;</span>A
       </motion.div>
       <div className="loading-label">Weaving the invitation</div>
       <div className="loading-bar-track">

@@ -99,7 +99,7 @@ export default function InvitationCard() {
                   <span className="cover-top-label">Holy Matrimony</span>
                   <div className="wax-seal">
                     <span className="seal-cross">&#10013;</span>
-                    <span className="seal-mono">V&amp;A</span>
+                    <span className="seal-mono">V<span className="mono-amp">&amp;</span>A</span>
                   </div>
                 </div>
               </div>

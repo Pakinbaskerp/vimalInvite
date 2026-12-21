@@ -7,7 +7,7 @@ import { useWedding } from "@/lib/WeddingContext";
 const PULL_THRESHOLD = 42;
 
 export default function CurtainGate() {
-  const { reducedMotion, gateOpen, setGateOpen } = useWedding();
+  const { reducedMotion, gateOpen, setGateOpen, audioRef } = useWedding();
   const [done, setDone] = useState(false);
   const [dragging, setDragging] = useState(false);
 
@@ -82,6 +82,10 @@ export default function CurtainGate() {
   function openCurtains() {
     if (gateOpen) return;
     setGateOpen(true);
+    if (audioRef?.current) {
+      audioRef.current.volume = 1;
+      audioRef.current.play().catch(() => {});
+    }
     if (!reducedMotion && typeof confetti === "function") {
       confetti({
         particleCount: 55,
@@ -176,7 +180,7 @@ export default function CurtainGate() {
           <span className="amp">&amp;</span>
           <span className="script-name foil-orchid">Ancy</span>
         </div>
-        <div className="gate-date">18 January 2027</div>
+        <div className="gate-date">18 &amp; 20 January 2027</div>
       </div>
 
       <div className="ribbon-assembly">
