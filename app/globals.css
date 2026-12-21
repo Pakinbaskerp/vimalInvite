@@ -18,13 +18,6 @@
   --rose-border:rgba(122,24,72,0.24);
   --shadow-soft:0 18px 48px rgba(61,10,38,0.16);
   --shadow-card:0 28px 72px rgba(56,12,38,0.24);
-  --font-serif:var(--font-cormorant),Georgia,serif;
-  --font-editorial:var(--font-bodoni),var(--font-cormorant),Georgia,serif;
-  --font-script:var(--font-great-vibes),var(--font-cormorant),Georgia,serif;
-  --font-brush:var(--font-sacramento),var(--font-great-vibes),var(--font-cormorant),Georgia,serif;
-  --font-display:var(--font-cinzel-decorative),var(--font-cinzel),Georgia,serif;
-  --font-caps:var(--font-cinzel),Georgia,serif;
-  --font-ui:var(--font-jakarta),system-ui,sans-serif;
 }
 
 /* Shimmering Liquid Gold & Royal Wine-Rose Foil Text Utilities */
@@ -76,6 +69,17 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:hidden}
 body{
+  /* Declared here (not :root) because Next.js's next/font/local variables
+     (--font-cormorant, --font-great-vibes, etc.) are only set on <body> via
+     its generated class; :root is an ancestor and can't see them, which made
+     every var() reference below resolve to nothing. */
+  --font-serif:var(--font-cormorant),Georgia,serif;
+  --font-editorial:var(--font-bodoni),var(--font-cormorant),Georgia,serif;
+  --font-script:var(--font-great-vibes),var(--font-cormorant),Georgia,serif;
+  --font-brush:var(--font-sacramento),var(--font-great-vibes),var(--font-cormorant),Georgia,serif;
+  --font-display:var(--font-cinzel-decorative),var(--font-cinzel),Georgia,serif;
+  --font-caps:var(--font-cinzel),Georgia,serif;
+  --font-ui:var(--font-jakarta),system-ui,sans-serif;
   font-family:var(--font-serif);
   color:var(--plum-ink);
   background:linear-gradient(180deg,#f3e5f5 0%,#fff3f7 32%,#efe3f7 66%,#f9ebf2 100%);

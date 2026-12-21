@@ -23,12 +23,12 @@ const cormorant = localFont({
 
 const bodoni = localFont({
   src: [
-    { path: "./fonts/playfair-display/500-normal.woff2", weight: "500", style: "normal" },
-    { path: "./fonts/playfair-display/500-italic.woff2", weight: "500", style: "italic" },
-    { path: "./fonts/playfair-display/600-normal.woff2", weight: "600", style: "normal" },
-    { path: "./fonts/playfair-display/600-italic.woff2", weight: "600", style: "italic" },
-    { path: "./fonts/playfair-display/700-normal.woff2", weight: "700", style: "normal" },
-    { path: "./fonts/playfair-display/700-italic.woff2", weight: "700", style: "italic" },
+    { path: "./fonts/bodoni-moda/500-normal.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/bodoni-moda/500-italic.woff2", weight: "500", style: "italic" },
+    { path: "./fonts/bodoni-moda/600-normal.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/bodoni-moda/600-italic.woff2", weight: "600", style: "italic" },
+    { path: "./fonts/bodoni-moda/700-normal.woff2", weight: "700", style: "normal" },
+    { path: "./fonts/bodoni-moda/700-italic.woff2", weight: "700", style: "italic" },
   ],
   variable: "--font-bodoni",
   display: "swap",

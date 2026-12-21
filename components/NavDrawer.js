@@ -8,7 +8,6 @@ const LINKS = [
   { href: "#home", label: "Home" },
   { href: "#invitation", label: "Our Invitation" },
   { href: "#savedate", label: "Save the Date" },
-  { href: "#couple", label: "Couple Portrait" },
   { href: "#blessings", label: "Blessings Box" },
 ];
 

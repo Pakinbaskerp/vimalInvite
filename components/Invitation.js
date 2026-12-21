@@ -9,7 +9,6 @@ import CurtainGate from "./CurtainGate";
 import Hero from "./Hero";
 import InvitationCard from "./InvitationCard";
 import SaveTheDate from "./SaveTheDate";
-import CoupleSection from "./CoupleSection";
 import BlessingsSection from "./BlessingsSection";
 import Footer from "./Footer";
 import FloatingPetals from "./FloatingPetals";
@@ -42,7 +41,6 @@ function InvitationInner() {
         <Hero />
         <InvitationCard />
         <SaveTheDate />
-        <CoupleSection />
         <BlessingsSection />
         <Footer />
       </main>
