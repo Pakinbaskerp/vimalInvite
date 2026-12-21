@@ -85,14 +85,14 @@ export default function SaveTheDate() {
 
   return (
     <section className="section savedate-section" id="savedate">
-      <div className="section-bg-art" aria-hidden="true">
+      <div className="section-bg-art savedate-bg-art" aria-hidden="true">
         <Image
-          src="/images/hero-couple.png"
+          src="/images/theme-courtyard-floral.png"
           alt=""
           fill
           sizes="100vw"
           quality={55}
-          style={{ objectFit: "contain", objectPosition: "center 30%" }}
+          style={{ objectFit: "cover", objectPosition: "center 30%" }}
         />
       </div>
       <div className="section-bg-scrim" aria-hidden="true" />
@@ -111,7 +111,9 @@ export default function SaveTheDate() {
         <div className="arch-card-wrap">
           <div className="arch-floral-band" aria-hidden="true" />
           <div className="arch-card">
+            <div className="arch-card-photo" aria-hidden="true" />
             <div className="arch-seal-pill">V &amp; A</div>
+            <div className="arch-card-content">
 
             <div className="cal-tabs" role="tablist" aria-label="Select celebration date">
               <button
@@ -221,6 +223,7 @@ export default function SaveTheDate() {
                   ))
                 )}
               </div>
+            </div>
             </div>
           </div>
         </div>

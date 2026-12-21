@@ -1,50 +1,34 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { motion } from "framer-motion";
 import { useWedding } from "@/lib/WeddingContext";
 
+const PATH_LEFT = ["8vw", "78vw", "62vw", "92vw", "48vw", "15vw", "4vw", "35vw", "8vw"];
+const PATH_TOP = ["12vh", "8vh", "38vh", "62vh", "88vh", "68vh", "40vh", "22vh", "12vh"];
+
 export default function ShootingStars() {
-  const layerRef = useRef(null);
   const { reducedMotion, gateOpen } = useWedding();
 
-  useEffect(() => {
-    if (!gateOpen || reducedMotion) return undefined;
-    const layer = layerRef.current;
-    if (!layer) return undefined;
+  if (!gateOpen || reducedMotion) return null;
 
-    let stopped = false;
-    const timeouts = [];
-
-    function spawnStar() {
-      if (!document.hidden) {
-        const s = document.createElement("span");
-        s.className = "shooting-star";
-        s.style.left = Math.random() * 70 + "vw";
-        s.style.top = Math.random() * 45 + "vh";
-        const angle = 14 + Math.random() * 14;
-        const dist = 420 + Math.random() * 260;
-        s.style.setProperty("--ang", angle + "deg");
-        s.style.setProperty("--dist", dist + "px");
-        const dur = 2.2 + Math.random() * 1.6;
-        s.style.animationDuration = dur + "s";
-        layer.appendChild(s);
-        timeouts.push(setTimeout(() => s.remove(), dur * 1000 + 200));
-      }
-      if (!stopped) {
-        timeouts.push(setTimeout(spawnStar, 900 + Math.random() * 700));
-      }
-    }
-
-    // Kick off 3 overlapping streams so 2-3 stars are always in flight.
-    timeouts.push(setTimeout(spawnStar, 100));
-    timeouts.push(setTimeout(spawnStar, 700));
-    timeouts.push(setTimeout(spawnStar, 1300));
-
-    return () => {
-      stopped = true;
-      timeouts.forEach(clearTimeout);
-    };
-  }, [gateOpen, reducedMotion]);
-
-  return <div id="starsLayer" ref={layerRef} aria-hidden="true" />;
+  return (
+    <div className="roaming-star-layer" aria-hidden="true">
+      <motion.div
+        className="roaming-star"
+        animate={{
+          left: PATH_LEFT,
+          top: PATH_TOP,
+          scale: [1, 1.3, 0.9, 1.25, 1, 1.3, 0.95, 1.1, 1],
+        }}
+        transition={{
+          duration: 28,
+          ease: "linear",
+          repeat: Infinity,
+          repeatType: "loop",
+        }}
+      >
+        <span className="roaming-star-twinkle" />
+      </motion.div>
+    </div>
+  );
 }
